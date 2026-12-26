@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.aquavisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CrosshairMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

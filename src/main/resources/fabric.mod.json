@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "aquavisuals",
+  "version": "${version}",
+  "name": "AquaVisuals",
+  "description": "Красивый клиентский визуальный мод с тёмной водно-чёрно-белой темой и плавными анимациями.",
+  "authors": [
+    "AquaVisuals Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/aquavisuals/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.aquavisuals.client.AquaVisualsClient"
+    ]
+  },
+  "mixins": [
+    "aquavisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
